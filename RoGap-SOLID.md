@@ -1,0 +1,1 @@
+This is walkthrough of the different SOLID principles we used in our game development
