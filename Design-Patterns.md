@@ -1,6 +1,9 @@
 # Model View Controller
 
-We used Model-View-Controller (MVC) design pattern in our game development. It follows that each of the components has its own pattern as shown below.
+We used Model-View-Controller (MVC) design pattern in our game development. It follows that each of the components has its own pattern as shown below. For instance, PauseGameController (controller) doesn't directly update the GameWindow (view) since it this done by the GameLoopInteractorReference (the model).
+
+
+<img width="1352" alt="image" src="https://user-images.githubusercontent.com/94993837/206430552-16bd3f83-c740-43dd-a905-6dc8fd6564d1.png">
 
 ## The model
 The Observer Design Patten represents the logic of our application (Model). Through this pattern, the Model is able to interact with the views and controllers without knowing anything about them. This pattern makes the interaction between all classes loosely coupled.
@@ -9,5 +12,5 @@ The Observer Design Patten represents the logic of our application (Model). Thro
 The strategy pattern decouples user inputs from the game's logic (Model) and interfaces (View). Therefore, it separates the implementation of the class from the performance of the algorithms
 
 ## The View
-The Composite Design Pattern represents an application's view (main window & buttons). This pattern provides a unified access point for all views of the model. The design composes more similar objects so that they can be manipulated as one object
+The Composite Design Pattern represents an application's view (the game window & user input). This pattern provides a unified access point for all views of the model. The design composes more similar objects so that they can be manipulated as one object
 
