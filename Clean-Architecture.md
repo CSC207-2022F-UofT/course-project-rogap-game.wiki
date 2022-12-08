@@ -1,0 +1,1 @@
+The following is a guide to the clean architecture we implemented in our game, all credit to Uncle Bob!
