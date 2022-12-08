@@ -14,3 +14,5 @@ The strategy pattern decouples user inputs from the game's logic (Model) and int
 ## The View
 The Composite Design Pattern represents an application's view (the game window & user input). This pattern provides a unified access point for all views of the model. The design composes more similar objects so that they can be manipulated as one object
 
+## Summary
+<img width="864" alt="Screenshot 2022-12-08 at 06 07 47" src="https://user-images.githubusercontent.com/94993837/206431660-c4f122dd-210d-4239-be37-5a386a615cf4.png">
