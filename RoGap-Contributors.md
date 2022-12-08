@@ -1,0 +1,1 @@
+These are the ever amazing and committed contributors who developed the game!
