@@ -1,0 +1,1 @@
+This page introduces you on how to play different games
