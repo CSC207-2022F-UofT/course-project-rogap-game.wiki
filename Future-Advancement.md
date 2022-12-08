@@ -1,0 +1,1 @@
+These are some interesting suggestions that the contributors came up, to highlight the openness and flexibility to future improvements and extensions!
