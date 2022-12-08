@@ -1,1 +1,1 @@
-Welcome to the course-project-rogap-game wiki!
+Welcome to RoGap, please check the pages on the right of this window!
