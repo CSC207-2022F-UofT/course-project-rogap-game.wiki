@@ -5,7 +5,7 @@ We used Model-View-Controller (MVC) design pattern in our game development. It f
 
 <img width="1352" alt="image" src="https://user-images.githubusercontent.com/94993837/206430552-16bd3f83-c740-43dd-a905-6dc8fd6564d1.png">
 
-## The model
+## The Model
 The Observer Design Patten represents the logic of our application (Model). Through this pattern, the Model is able to interact with the views and controllers without knowing anything about them. The GameLoopInteractorReference interface defines a mechanism that notifies the GameWindow about any events that happen to the object they’re observing, in this case, the paused screen. This pattern makes the interaction between all classes loosely coupled.
 
 ## The Controller
